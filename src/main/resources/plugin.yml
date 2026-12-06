@@ -1,0 +1,4 @@
+name: ChatBubble
+version: 1.0
+main: com.example.chatbubble.ChatBubble
+api-version: '26.3'
